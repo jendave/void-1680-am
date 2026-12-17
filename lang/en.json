@@ -1,0 +1,6 @@
+{
+	"VOID1680AM": {
+		"ErrorMissingTable": "VOID 1680 AM: this world has no roll table named \"{name}\". Import the VOID 1680 AM adventure, or copy the roll tables from the compendium into the world.",
+		"ErrorStep": "VOID 1680 AM: the broadcast step failed: {message}"
+	}
+}

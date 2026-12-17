@@ -167,8 +167,7 @@
   "folder": "OETDhMywyXsukh5G",
   "sort": 125000,
   "ownership": {
-    "default": 0,
-    "zlK60vHSGoQpBLM1": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -179,7 +178,7 @@
     "systemVersion": "0.8.2",
     "createdTime": 1741638469703,
     "modifiedTime": 1741919462057,
-    "lastModifiedBy": "2aM9JsscXLsIZhiB",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "_key": "!tables!yB1Ydtq1wJdkENWP"

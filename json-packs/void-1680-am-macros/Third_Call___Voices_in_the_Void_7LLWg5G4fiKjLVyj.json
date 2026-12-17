@@ -4,11 +4,10 @@
   "author": "2aM9JsscXLsIZhiB",
   "img": "modules/void-1680-am/assets/icons/inverted-dice-3.svg",
   "scope": "global",
-  "command": "// Macro by David Hudson under the MIT License.\n\nfunction printMessage(message) {\n    let chatData = { content: message };\n    ChatMessage.applyRollMode(chatData, game.settings.get(\"core\", \"rollMode\"));\n    ChatMessage.create(chatData, {})\n};\n\nfunction resetRollTables(item, index) {\n    game.tables.getName(item).resetResults();;\n}\n\ntry {\n    let rollTableName = \"Third Call - Voices in the Void\";\n    let rollTableTitle = \"Third Call - Voices in the Void\";\n    let title = \"<h2>\" + rollTableTitle + \"</h2>\";\n    let message = \"On a Caller’s third call, generate a follow-up to the previous call – a twist or turn in their story.\";\n\n    printMessage(title + message);\n    const songBlockRoll = await game.tables.getName(rollTableName).draw(options = { recursive: true, rollMode: game.settings.get(\"core\", \"rollMode\") });\n}\ncatch (e) {\n    console.log(e);\n}",
+  "command": "// Macro by David Hudson under the MIT License.\n// Runs one step of a VOID 1680 AM broadcast; see the Gameplay journal entry.\nconst api = game.modules.get(\"void-1680-am\")?.api;\nif (!api) return ui.notifications.error(\"Enable the VOID 1680 AM module to use this macro.\");\nawait api.call(3, { voices: true });\n",
   "folder": "FMn99lsjEzpYtzMG",
   "ownership": {
-    "default": 0,
-    "2aM9JsscXLsIZhiB": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -20,7 +19,7 @@
     "systemVersion": "0.8.2",
     "createdTime": 1741919108418,
     "modifiedTime": 1741919393506,
-    "lastModifiedBy": "2aM9JsscXLsIZhiB"
+    "lastModifiedBy": null
   },
   "_id": "7LLWg5G4fiKjLVyj",
   "sort": 300000,

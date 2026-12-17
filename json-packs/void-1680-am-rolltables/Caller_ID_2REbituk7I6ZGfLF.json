@@ -858,8 +858,7 @@
   "folder": "kKZbtmTmvcVbNUCz",
   "sort": 300000,
   "ownership": {
-    "default": 0,
-    "zlK60vHSGoQpBLM1": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -870,7 +869,7 @@
     "systemVersion": "0.8.2",
     "createdTime": 1741638467403,
     "modifiedTime": 1742511442336,
-    "lastModifiedBy": "LNdOnjOqvcwvS2UG",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "formula": "1d16",

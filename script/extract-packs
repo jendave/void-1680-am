@@ -3,13 +3,16 @@
 # source under json-packs/. Run this after editing compendium contents in the
 # Foundry client to bring those changes back into version control.
 #
-# Requires a prior build so that dist/packs/ exists (npm run build).
+# Requires a prior build so that dist/packs/ exists (npm run build). The Quick
+# Start adventure is skipped: it is generated from the other packs, so edit
+# those instead.
 
 set -eu
 
 for src in dist/packs/*/; do
 	pack=${src%*/}  # remove the trailing "/"
 	pack=${pack##*/} # get everything after the final "/"
+	[ "${pack}" = "void-1680-am-adventure" ] && continue
 	(
 		npx fvtt package --id void-1680-am --type Module unpack "${pack}" -c --json --in "dist/packs" --out "json-packs/${pack}"
 	)

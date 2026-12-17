@@ -72,7 +72,7 @@ jobs:
       # Pin the Node version so releases don't break when the runner image
       # updates its default Node. Matches the Node version FoundryVTT ships with.
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 24
           cache: npm
@@ -81,9 +81,10 @@ jobs:
       - name: NPM Install packages
         run: npm ci
 
-      # Assemble the distributable module under dist/: copy the manifest, assets,
-      # and docs, and compile the JSON compendium sources in json-packs/ into
-      # LevelDB packs under dist/packs.
+      # Validate, then assemble the distributable module under dist/: copy the
+      # manifest, scripts, translations, assets and docs, and compile the JSON
+      # compendium sources in json-packs/, plus the generated Quick Start
+      # adventure, into LevelDB packs under dist/packs.
       - name: Build Module
         run: npm run build
 

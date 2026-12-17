@@ -15,7 +15,7 @@
       "image": {},
       "text": {
         "format": 1,
-        "content": "<h3 id=\"install-resources\">Install Resources</h3><h4 id=\"list-of-compendiums\">List of Compendiums</h4><ul><li><em>VOID 1680 AM Roll Tables Compendium</em></li><li><em>VOID 1680 AM Macros Compendium</em></li><li><em>VOID 1680 AM Gameplay Compendium</em></li></ul><img src=\"modules/void-1680-am/docs/compendium-list.jpg\" /><p></p><h4 id=\"from-the-void-1680-am-roll-tables-compendium-\">From the <em>VOID 1680 AM Roll Tables Compendium</em></h4><ul><li>Copy all roll tables from the Compendium into the Rollable Tables tab.</li></ul><img src=\"modules/void-1680-am/docs/rolltables-list.jpg\" /><p></p><h4 id=\"from-the-void-1680-am-macros-compendium-\">From the <em>VOID 1680 AM Macros Compendium</em></h4><ul><li>Copy the all the macros from the Compendium to the Macros tab.</li><li>Individual macros can be dragged onto the Macro bar as needed.</li></ul><img src=\"modules/void-1680-am/docs/macros-list.jpg\" /><p></p><h4 id=\"from-the-void-1680-am-gameplay-compendium-\">From the <em>VOID 1680 AM Gameplay Compendium</em></h4><ul><li>Copy the all of the entries from the Compendium into the Journal tab for easy reference.</li><li>The <em>Gameplay</em> journal entry describes how to play the game using the macros and roll tables.</li></ul><img src=\"modules/void-1680-am/docs/journal-entries-list.jpg\" /><p></p><h3 id=\"gameplay-screenshots\">Gameplay Screenshots</h3><img src=\"modules/void-1680-am/docs/beginning-broadcast.jpg\" /><p></p><img src=\"modules/void-1680-am/docs/concluding-broadcast.jpg\" />"
+        "content": "<h3 id=\"quick-start\">Quick Start</h3><p>Import the <em>VOID 1680 AM Quick Start</em> adventure from the <em>VOID 1680 AM</em> compendium folder. It brings every roll table, macro and journal entry into the world in one step. In Foundry v14 you can also choose <em>VOID 1680 AM</em> as the adventure when creating a world.</p><h3 id=\"install-resources\">Install Resources</h3><p>Or copy the resources into the world yourself:</p><h4 id=\"list-of-compendiums\">List of Compendiums</h4><ul><li><em>VOID 1680 AM Roll Tables Compendium</em></li><li><em>VOID 1680 AM Macros Compendium</em></li><li><em>VOID 1680 AM Gameplay Compendium</em></li></ul><img src=\"modules/void-1680-am/docs/compendium-list.jpg\" /><p></p><h4 id=\"from-the-void-1680-am-roll-tables-compendium-\">From the <em>VOID 1680 AM Roll Tables Compendium</em></h4><ul><li>Copy all roll tables from the Compendium into the Rollable Tables tab.</li></ul><img src=\"modules/void-1680-am/docs/rolltables-list.jpg\" /><p></p><h4 id=\"from-the-void-1680-am-macros-compendium-\">From the <em>VOID 1680 AM Macros Compendium</em></h4><ul><li>Copy all the macros from the Compendium to the Macros tab.</li><li>Individual macros can be dragged onto the Macro bar as needed.</li></ul><img src=\"modules/void-1680-am/docs/macros-list.jpg\" /><p></p><h4 id=\"from-the-void-1680-am-gameplay-compendium-\">From the <em>VOID 1680 AM Gameplay Compendium</em></h4><ul><li>Copy all of the entries from the Compendium into the Journal tab for easy reference.</li><li>The <em>Gameplay</em> journal entry describes how to play the game using the macros and roll tables.</li></ul><img src=\"modules/void-1680-am/docs/journal-entries-list.jpg\" /><p></p><h3 id=\"gameplay-screenshots\">Gameplay Screenshots</h3><img src=\"modules/void-1680-am/docs/beginning-broadcast.jpg\" /><p></p><img src=\"modules/void-1680-am/docs/concluding-broadcast.jpg\" />"
       },
       "video": {
         "controls": true,
@@ -23,8 +23,7 @@
       },
       "src": null,
       "ownership": {
-        "default": -1,
-        "LNdOnjOqvcwvS2UG": 3
+        "default": -1
       },
       "flags": {},
       "_stats": {
@@ -35,7 +34,7 @@
         "systemVersion": "0.8.2",
         "createdTime": 1741674594416,
         "modifiedTime": 1772062457474,
-        "lastModifiedBy": "MmM06BuCrG9h1GLg",
+        "lastModifiedBy": null,
         "exportSource": null
       },
       "category": null,
@@ -54,7 +53,7 @@
       "image": {},
       "text": {
         "format": 1,
-        "content": "<p>A TYPICAL NIGHT’S PROGRAMMING</p><p class=\"p1\">Here, we outline a full “turn” in VOID 1680 AM, consisting of a Song Block of three songs and your chatter before and after those songs play. This manual goes into further detail on each block in the following pages, but this basic formula illustrates the flow of each turn.</p><ul><li><p class=\"p1\">Execute the Song Block macros that corresponds to the appropriate song block (First, Second, Third, Fourth) for the night's programming.</p><ul><li><p>If the caller did not request a song, execute the \"&lt;Current Song Block&gt; (3 Songs)\" macro.</p></li><li><p>If a caller did request a song, execute the \"&lt;Current Song Block&gt; (2 Songs)\" macro.</p></li><li><p>The Chat tab will display the song prompts.</p></li><li><p>Pick songs for each prompt and queue them up in your player of choice.</p></li><li><p>When a Stranger Calls</p><ul><li><p>The Chat tab will sketch out the identity of your Caller and the contents of your conversation with them.</p></li><li><p>Some Callers will request a song for the next song block.</p><ul><li><p>A Prompt for the request will display in the Chat tab.</p></li><li><p>Make sure to use the \"&lt;Song Block&gt; (2 Songs)\" macro in the next block.</p></li></ul></li></ul></li></ul></li><li><p class=\"p1\">Hit record. Introduce the first song. Stop recording.</p></li><li><p class=\"p1\">Play the songs. Listen to them. Consider the questions posed with them, if any.</p></li><li><p class=\"p1\">When the songs finish, hit record and backsell them as much or as little as you like.</p></li><li><p class=\"p1\">Talk about your conversation with the Caller as much or as little as you like.</p></li><li><p class=\"p1\">Then, pause your recording and start again with the next song block.</p></li></ul>"
+        "content": "<p>A TYPICAL NIGHT’S PROGRAMMING</p><p class=\"p1\">Here, we outline a full “turn” in VOID 1680 AM, consisting of a Song Block of three songs and your chatter before and after those songs play. This manual goes into further detail on each block in the following pages, but this basic formula illustrates the flow of each turn.</p><ul><li><p class=\"p1\">Execute the Song Block macro that corresponds to the appropriate song block (First, Second, Third, Fourth) for the night's programming.</p><ul><li><p>If the caller did not request a song, execute the \"&lt;Current Song Block&gt; (3 Songs)\" macro.</p></li><li><p>If a caller did request a song, execute the \"&lt;Current Song Block&gt; (2 Songs)\" macro.</p></li><li><p>The Chat tab will display the song prompts.</p></li><li><p>Pick songs for each prompt and queue them up in your player of choice.</p></li><li><p>When a Stranger Calls</p><ul><li><p>The Chat tab will sketch out the identity of your Caller and the contents of your conversation with them.</p></li><li><p>Some Callers will request a song for the next song block.</p><ul><li><p>A Prompt for the request will display in the Chat tab.</p></li><li><p>Make sure to use the \"&lt;Song Block&gt; (2 Songs)\" macro in the next block.</p></li></ul></li></ul></li></ul></li><li><p class=\"p1\">Hit record. Introduce the first song. Stop recording.</p></li><li><p class=\"p1\">Play the songs. Listen to them. Consider the questions posed with them, if any.</p></li><li><p class=\"p1\">When the songs finish, hit record and backsell them as much or as little as you like.</p></li><li><p class=\"p1\">Talk about your conversation with the Caller as much or as little as you like.</p></li><li><p class=\"p1\">Then, pause your recording and start again with the next song block.</p></li></ul>"
       },
       "video": {
         "controls": true,
@@ -62,8 +61,7 @@
       },
       "src": null,
       "ownership": {
-        "default": -1,
-        "LNdOnjOqvcwvS2UG": 3
+        "default": -1
       },
       "flags": {},
       "_stats": {
@@ -74,7 +72,7 @@
         "systemVersion": "0.8.2",
         "createdTime": 1741674601143,
         "modifiedTime": 1741936281141,
-        "lastModifiedBy": "2aM9JsscXLsIZhiB",
+        "lastModifiedBy": null,
         "exportSource": null
       },
       "category": null,
@@ -93,7 +91,7 @@
       "image": {},
       "text": {
         "format": 1,
-        "content": "<p>Use the <strong>Concluding Your Broadcast</strong> macro to reset all of the \"Programming Your Song Blocks\" and \"Caller ID\" rolltables.</p>"
+        "content": "<p>Use the <strong>Concluding Your Broadcast</strong> macro to sign off after your fourth song block. It resets the \"Programming Your Song Blocks\" and \"Caller ID\" roll tables, ready for your next broadcast.</p>"
       },
       "video": {
         "controls": true,
@@ -101,8 +99,7 @@
       },
       "src": null,
       "ownership": {
-        "default": -1,
-        "LNdOnjOqvcwvS2UG": 3
+        "default": -1
       },
       "flags": {},
       "_stats": {
@@ -113,7 +110,7 @@
         "systemVersion": "0.8.2",
         "createdTime": 1741674606943,
         "modifiedTime": 1742007094200,
-        "lastModifiedBy": "2aM9JsscXLsIZhiB",
+        "lastModifiedBy": null,
         "exportSource": null
       },
       "category": null,
@@ -132,7 +129,7 @@
       "image": {},
       "text": {
         "format": 1,
-        "content": "<p>Use the <strong>Beginning Your Broadcast</strong> macro to reset all of the \"Programming Your Song Blocks\" and \"Caller ID\" rolltables.</p>"
+        "content": "<p>Use the <strong>Beginning Your Broadcast</strong> macro before your first song block. It resets the \"Programming Your Song Blocks\" and \"Caller ID\" roll tables so every song prompt and Caller card can be drawn again.</p>"
       },
       "video": {
         "controls": true,
@@ -141,8 +138,7 @@
       "src": null,
       "category": null,
       "ownership": {
-        "default": -1,
-        "2aM9JsscXLsIZhiB": 3
+        "default": -1
       },
       "flags": {},
       "_stats": {
@@ -154,7 +150,7 @@
         "systemVersion": "0.8.2",
         "createdTime": 1741935182181,
         "modifiedTime": 1741935194591,
-        "lastModifiedBy": "2aM9JsscXLsIZhiB"
+        "lastModifiedBy": null
       },
       "_key": "!journal.pages!Bkl3Xmrcs70xqsuC.tgtGJLS5E6Dqa1CN"
     },
@@ -180,8 +176,7 @@
       "src": null,
       "category": null,
       "ownership": {
-        "default": -1,
-        "2aM9JsscXLsIZhiB": 3
+        "default": -1
       },
       "flags": {},
       "_stats": {
@@ -193,7 +188,7 @@
         "systemVersion": "0.8.2",
         "createdTime": 1742006925588,
         "modifiedTime": 1742007200741,
-        "lastModifiedBy": "2aM9JsscXLsIZhiB"
+        "lastModifiedBy": null
       },
       "_key": "!journal.pages!Bkl3Xmrcs70xqsuC.V2rTm0ewnKQgRCQQ"
     },
@@ -210,7 +205,7 @@
       "image": {},
       "text": {
         "format": 1,
-        "content": "<h2>Possible Issues</h2><ul><li><p>Error: \"There are no available results which can be drawn from this table.\"</p><ul><li><p>A table has run out of results to choose from. Run any of the following macros:</p><ul><li><p><em>Beginning your Broadcast</em></p></li><li><p><em>Concluding your Broadcast</em></p></li><li><p><em>Resetting Roll Tables</em></p></li></ul></li></ul></li></ul><h2>Contact</h2><ul><li><p>How do I contact the author about a bug fix/feendback?</p><ul><li><p>https://github.com/jendave/void-1680-am?tab=readme-ov-file#contact</p></li></ul></li></ul>"
+        "content": "<h2>Possible Issues</h2><ul><li><p>Error: \"There are no available results which can be drawn from this table.\"</p><ul><li><p>A table has run out of results to choose from. Run any of the following macros:</p><ul><li><p><em>Beginning your Broadcast</em></p></li><li><p><em>Concluding your Broadcast</em></p></li><li><p><em>Resetting Roll Tables</em></p></li></ul></li></ul></li><li><p>Error: \"this world has no roll table named …\"</p><ul><li><p>The macros draw from the roll tables in the world, not the compendium. Import the <em>VOID 1680 AM Quick Start</em> adventure, or copy the roll tables from the compendium.</p></li></ul></li></ul><h2>Contact</h2><ul><li><p>How do I contact the author about a bug fix or feedback?</p><ul><li><p><a href=\"https://github.com/jendave/void-1680-am?tab=readme-ov-file#contact\">See the Contact section of the README</a>.</p></li></ul></li></ul>"
       },
       "video": {
         "controls": true,
@@ -219,8 +214,7 @@
       "src": null,
       "category": null,
       "ownership": {
-        "default": -1,
-        "2aM9JsscXLsIZhiB": 3
+        "default": -1
       },
       "flags": {},
       "_stats": {
@@ -232,7 +226,7 @@
         "systemVersion": "0.8.2",
         "createdTime": 1742222229872,
         "modifiedTime": 1742222649962,
-        "lastModifiedBy": "2aM9JsscXLsIZhiB"
+        "lastModifiedBy": null
       },
       "_key": "!journal.pages!Bkl3Xmrcs70xqsuC.ka2suiPQH15FzdMo"
     }
@@ -240,8 +234,7 @@
   "folder": "xHWR4cE9Bsa3UX64",
   "sort": 100000,
   "ownership": {
-    "default": 0,
-    "LNdOnjOqvcwvS2UG": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -252,7 +245,7 @@
     "systemVersion": "0.8.2",
     "createdTime": 1741674587921,
     "modifiedTime": 1741934890245,
-    "lastModifiedBy": "2aM9JsscXLsIZhiB",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "categories": [],

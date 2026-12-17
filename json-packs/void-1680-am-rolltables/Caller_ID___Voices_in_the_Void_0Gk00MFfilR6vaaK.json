@@ -856,8 +856,7 @@
   "displayRoll": false,
   "folder": "1vs3LrQsYZVgtojz",
   "ownership": {
-    "default": 0,
-    "LNdOnjOqvcwvS2UG": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -868,7 +867,7 @@
     "systemVersion": "0.8.2",
     "createdTime": 1741677632604,
     "modifiedTime": 1742511607909,
-    "lastModifiedBy": "LNdOnjOqvcwvS2UG",
+    "lastModifiedBy": null,
     "exportSource": null
   },
   "formula": "1d16",

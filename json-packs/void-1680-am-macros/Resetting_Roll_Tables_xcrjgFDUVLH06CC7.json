@@ -6,11 +6,10 @@
   "author": "2aM9JsscXLsIZhiB",
   "img": "modules/void-1680-am/assets/icons/anticlockwise-rotation.svg",
   "scope": "global",
-  "command": "// Macro by David Hudson under the MIT License.\n\nfunction printMessage(message) {\n    let chatData = { content: message};\n    ChatMessage.applyRollMode(chatData, game.settings.get(\"core\",\"rollMode\"));\n    ChatMessage.create(chatData, {})\n};\n\ntry {\n    let title = \"<h3>Resetting Roll Tables</h3>\";\n    let message = \"Resetting Roll Tables.<p><h4>Restarting!</h4>\";\n    printMessage(title + message);\n    const rollTableNames = [ \"The First Song Block: Clubs\", \"The Second Song Block: Diamonds\", \"The Third Song Block: Spades\", \"The Fourth Song Block: Hearts\", \"Caller ID\", \"Caller ID - Voices in the Void\"];\n\n    rollTableNames.forEach(resetRollTables);\n\n    function resetRollTables(item, index) {\n      game.tables.getName(item).resetResults();;\n    }\n\n}\ncatch (e) {\n    console.log(e);\n}",
+  "command": "// Macro by David Hudson under the MIT License.\n// Runs one step of a VOID 1680 AM broadcast; see the Gameplay journal entry.\nconst api = game.modules.get(\"void-1680-am\")?.api;\nif (!api) return ui.notifications.error(\"Enable the VOID 1680 AM module to use this macro.\");\nawait api.resetTables();\n",
   "sort": 0,
   "ownership": {
-    "default": 0,
-    "2aM9JsscXLsIZhiB": 3
+    "default": 0
   },
   "flags": {},
   "_stats": {
@@ -22,7 +21,7 @@
     "systemVersion": "0.8.2",
     "createdTime": 1742192137792,
     "modifiedTime": 1742221738958,
-    "lastModifiedBy": "2aM9JsscXLsIZhiB"
+    "lastModifiedBy": null
   },
   "_key": "!macros!xcrjgFDUVLH06CC7"
 }
